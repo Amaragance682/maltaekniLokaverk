@@ -1,0 +1,29 @@
+# secrets: the ElevenLabs key
+.env
+
+# copyrighted or downloaded sources: course slides, Eiríkur's book, the pronunciation dictionary
+# (docs/sources.md says where each comes from and how to fetch the dictionary again)
+sources/
+
+# voice audio: the voice is a clone of a real person's voice, used with consent, not published
+audio/
+reference/*.wav
+reference/*.mp3
+
+# local working notes: kept on the author's machine, not published
+CLAUDE.md
+docs/HANDOFF.md
+docs/STATUS.md
+docs/journal.md
+docs/decisions.md
+docs/archive/
+docs/research-brief.md
+docs/report-outline.md
+docs/skyrim-video.md
+data/npc_lines.csv
+report/skyrsla-drog.*
+
+# python
+.venv/
+__pycache__/
+*.pyc

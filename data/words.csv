@@ -1,0 +1,41 @@
+id,word,ipa_dict,ipa_tts,features,in_english,check_feature,check_question,status,notes
+draugur,draugur,trœyːɣʏr,ˈtrœiːɣʏr,vowel_au;fricative_ɣ;no_voiced_stops;final_devoicing,,vowel_au,au as Icelandic au (not English 'ow')?,final,
+auga,auga,œyːɣa,ˈœiːɣa,vowel_au;fricative_ɣ,,vowel_au,au as Icelandic au (not English 'ow')?,final,
+laugavegur,Laugavegur,lœyːɣavɛɣʏr,ˈlœiːɣaˌvɛɣʏr,vowel_au;fricative_ɣ;compound_stress;final_devoicing,known,vowel_au,au as Icelandic au (not English 'ow')?,final,
+vollur,völlur,vœtlʏr,ˈvœtlʏr,vowel_ö;vowel_u;stop_insertion;final_devoicing,,vowel_ö,ö as Icelandic ö?,final,slides 2.1.1 example
+hundur,hundur,hʏntʏr,ˈhʏntʏr,vowel_u;no_voiced_stops;final_devoicing,,vowel_u,u as Icelandic u (not 'uh' or 'oo')?,final,
+jokull,jökull,jœːkʏtl̥,ˈjœːkʏtl̥,vowel_ö;vowel_u;stop_insertion;final_devoicing;j,,vowel_ö,ö as Icelandic ö?,final,
+epli,epli,ɛhplɪ,ˈɛhplɪ,preaspiration,,preaspiration,an h before the p?,final,teacher's example
+teppi,teppi,tʰɛhpɪ,ˈtʰɛhpɪ,preaspiration;aspiration,,preaspiration,an h before the p?,final,teacher's example
+hekla,Hekla,hɛhkla,ˈhɛhkla,preaspiration,known,preaspiration,an h before the k?,final,NPC sentence
+ekki,ekki,ɛhcɪ,ˈɛhcɪ,preaspiration;palatal_stop,,preaspiration,an h before the k?,final,
+hestur,hestur,hɛstʏr,ˈhɛstʏr,vowel_u;final_devoicing,,vowel_u,u in -ur as Icelandic u (not 'uh' or 'er')?,final,slides 2.3.6 example
+saell,sæll,saitl̥,ˈsaitl̥,stop_insertion;final_devoicing,,stop_insertion,ll said as 'tl'?,final,slides 2.3.6 example
+velta,velta,vɛl̥ta,ˈvɛl̥ta,sonorant_devoicing,,sonorant_devoicing,a voiceless (breathy) l before the t?,final,slides 2.3.7 example
+hjarta,hjarta,çar̥ta,ˈçar̥ta,fricative_ç;sonorant_devoicing,,sonorant_devoicing,a voiceless (breathy) r before the t?,final,NPC sentence
+hrafn,hrafn,r̥apn̥,ˈr̥apn̥,voiceless_hr;f_to_p;final_devoicing,,voiceless_initial,hr as a voiceless (breathy) r?,final,NPC sentence
+fjall,fjall,fjatl̥,ˈfjatl̥,stop_insertion;final_devoicing;j,,stop_insertion,ll said as 'tl'?,final,NPC word
+snjor,snjór,stnjouːr,ˈstnjouːr,stop_insertion;j,,stop_insertion,a t inside sn ('stnjór')?,final,NPC word; slides 2.6 example
+olafur,Ólafur,ouːlavʏr,ˈouːlavʏr,f_to_v;vowel_u;final_devoicing,,fricative,f said as v?,final,NPC word
+thordur,Þórður,θourðʏr,ˈθourðʏr,fricative_θ;fricative_ð;vowel_u;final_devoicing,,fricative,ð as in 'this' (not d)?,final,NPC sentence
+gud,Guð,kvʏːð,ˈkvʏːð,exception;no_voiced_stops;vowel_u;fricative_ð,,exception,said 'kvuð' (not English 'good')?,final,slides 3.1 exception; NPC sentence
+langjokull,Langjökull,,ˈlauɲˌcœkʏtl̥,diphthong_ng;palatal_stop;vowel_ö;stop_insertion;compound_stress,,diphthong_ng,Lang said as 'laung'?,final,not in the dictionary: built from langjökul [lauɲcœkʏl] and the ending of jökull; confirmed by ear
+eyjafjallajokull,Eyjafjallajökull,eijafjatlajœkʏtl̥,ˈeijaˌfjatlaˌjœkʏtl̥,compound_stress;stop_insertion;vowel_ö;vowel_u;final_devoicing;j,known,stop_insertion,both ll said as 'tl'?,final,NPC sentence
+draumur,draumur,trœyːmʏr,ˈtrœiːmʏr,vowel_au;no_voiced_stops;vowel_u;final_devoicing,,vowel_au,au as Icelandic au (not English 'ow')?,final,
+jord,jörð,jœrð,ˈjœrð,vowel_ö;fricative_ð;j,,vowel_ö,ö as Icelandic ö?,final,
+bjorn,björn,pjœrtn̥,ˈpjœrtn̥,vowel_ö;stop_insertion;no_voiced_stops;final_devoicing;j,,stop_insertion,rn said as 'rtn'?,final,also a name
+vatn,vatn,vahtn̥,ˈvahtn̥,preaspiration;final_devoicing,,preaspiration,an h before the t?,final,slides 2.5 has vatna
+nott,nótt,nouht,ˈnouht,preaspiration,,preaspiration,an h before the t?,final,preaspiration at the end of the word
+folk,fólk,foul̥k,ˈfoul̥k,sonorant_devoicing,,sonorant_devoicing,a voiceless (breathy) l before the k?,final,
+hjalp,hjálp,çaul̥p,ˈçaul̥p,sonorant_devoicing;fricative_ç,,sonorant_devoicing,a voiceless (breathy) l before the p?,final,
+banki,banki,pauɲ̊cɪ,ˈpauɲ̊cɪ,diphthong_ng;sonorant_devoicing;palatal_stop;no_voiced_stops,,diphthong_ng,ban said as 'baun'?,final,slides 2.7 example; voiceless ŋ before k
+island,Ísland,istlant,ˈistlant,stop_insertion;no_voiced_stops,,stop_insertion,a t inside sl ('Ístland')?,final,sl → [stl]
+steinn,steinn,steitn̥,ˈsteitn̥,stop_insertion;final_devoicing,,stop_insertion,nn said as 'tn'?,final,nn → [tn] after a diphthong
+saga,saga,saːɣa,ˈsaːɣa,fricative_ɣ,homograph,fricative,a soft g (not English hard g)?,final,English 'saga' has a hard g
+hvalur,hvalur,kʰvaːlʏr,ˈkʰvaːlʏr,hv;aspiration;vowel_u;final_devoicing,,hv,hv said as 'kv' (not 'wh')?,final,hv is [kv] in standard pronunciation
+thingvellir,Þingvellir,,ˈθiŋkˌvɛtlɪr,fricative_θ;stop_insertion;compound_stress,known,stop_insertion,ll said as 'tl'?,final,not in the dictionary: built from þingvelli [θiŋkvɛtlɪ]; confirmed by ear
+hnifur,hnífur,n̥iːvʏr,ˈn̥iːvʏr,voiceless_hn;f_to_v;vowel_u;final_devoicing,,voiceless_initial,hn as a voiceless (breathy) n?,final,
+geysir,Geysir,ceiːsɪr,ˈceiːsɪr,palatal_stop;final_devoicing,known,palatal_stop,G as a 'ky' sound (not 'guy' or 'gee')?,final,English 'geyser'
+reykjavik,Reykjavík,reiːcavik,ˈreiːcaˌvik,palatal_stop;compound_stress,known,palatal_stop,kj as one 'ky' sound?,final,
+oli,Óli,ouːlɪ,ˈouːlɪ,npc_name,,npc_name,sounds like Óli as you say it?,final,the NPC's name for the author
+gull,gull,kʏtl̥,ˈkʏtl̥,vowel_u;stop_insertion;no_voiced_stops;final_devoicing,homograph,vowel_u,u as Icelandic u (not English 'gull')?,final,English 'gull' (the bird)

@@ -1,0 +1,121 @@
+name,clip,phones,word,model,revision
+auga_A,audio/main/auga_A_v4_a.mp3,s eː ɔ ɡ a ə ɡ ɛ n,ɔ ɡ a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+auga_B,audio/main/auga_B_v4_b.mp3,s eː oː ɡ a ə ɡ ɛ n,oː ɡ a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+auga_Q,audio/main/auga_Q_v4_a.mp3,s eː oː j a ɐ ɡ ɛ n,oː j a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+banki_A,audio/main/banki_A_v4_a.mp3,s eɪ b a ŋ k i ə ɡ ɛ n,b a ŋ k i,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+banki_B,audio/main/banki_B_v4_a.mp3,s eː b ɑː n a k i ə ɡ ɛ n,b ɑː n a k i,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+banki_Q,audio/main/banki_Q_v4_a.mp3,s eɪ b aʊ n t iː ə ɡ ɛ n,b aʊ n t iː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+bjorn_A,audio/main/bjorn_A_v4_a.mp3,s eɪ b j ɔ n ə ɡ ɛ n,b j ɔ n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+bjorn_B,audio/main/bjorn_B_v4_a.mp3,s eː p j oː d ə n ə ɡ ɛ n,p j oː d ə n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+bjorn_Q,audio/main/bjorn_Q_v4_a.mp3,s eɪ p j uː t ə n ə ɡ ɛ n,p j uː t ə n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+draugur_A,audio/main/draugur_A_v4_a.mp3,s eː d r aʊ ɡ ʊ r ə ɡ ɛ n,d r aʊ ɡ ʊ r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+draugur_B,audio/main/draugur_B_v4_b.mp3,s eː t r oː ɡ uː ə ɡ ɛ n,t r oː ɡ uː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+draugur_Q,audio/main/draugur_Q_v4_a.mp3,s eɪ t r oː ɡ y ə ɡ ɛ n,t r oː ɡ y,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+draumur_A,audio/main/draumur_A_v4_a.mp3,s eː d r aʊ m ø r ə ɡ ɛ n,d r aʊ m ø r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+draumur_B,audio/main/draumur_B_v4_b.mp3,s eɪ t r oː m uː ə ɡ ɛ n,t r oː m uː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+draumur_Q,audio/main/draumur_Q_v4_a.mp3,s eɪ t r ɔ m y ə ɡ ɛ n,t r ɔ m y,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+ekki_A,audio/main/ekki_A_v4_a.mp3,s eː eː x ɡ iː ə ɡ ɛ n,eː x ɡ iː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+ekki_B,audio/main/ekki_B_v4_a.mp3,s eː ɛ x ɨ ə ɡ ɛ n,ɛ x ɨ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+ekki_Q,audio/main/ekki_Q_v4_a.mp3,s eː ɛ k iː ə ɡ ɛ n,ɛ k iː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+epli_A,audio/main/epli_A_v4_a.mp3,s eː ɛ p l iː ə ɡ ɛ n,ɛ p l iː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+epli_B,audio/main/epli_B_v4_a.mp3,s eː ɛ p l i ə ɡ ɛ n,ɛ p l i,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+epli_Q,audio/main/epli_Q_v4_a.mp3,s eː ɛ p l i ə ɡ ɛ n,ɛ p l i,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+eyjafjallajokull_A,audio/main/eyjafjallajokull_A_v4_a.mp3,s eː əɪ a f j a d l aɪ ø ɡ ʊ ɬ ə ɡ ɛ n,əɪ a f j a d l aɪ ø ɡ ʊ ɬ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+eyjafjallajokull_B,audio/main/eyjafjallajokull_B_v4_a.mp3,s eː a j a f j a t l a j ø k ə ə ɡ ɛ n,a j a f j a t l a j ø k ə,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+eyjafjallajokull_Q,audio/main/eyjafjallajokull_Q_v4_a.mp3,s eː eː j a f j a t l a j ø k ə l t ə ɡ ɛ n,eː j a f j a t l a j ø k ə l t,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+fjall_A,audio/main/fjall_A_v4_a.mp3,s eː f iː a l ə ɡ ɛ n,f iː a l,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+fjall_B,audio/main/fjall_B_v4_a.mp3,s eɪ f iː a t ə ɐ ɡ ɛ n,f iː a t ə,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+fjall_Q,audio/main/fjall_Q_v4_a.mp3,s eɪ f a t ə ə ɡ ɛ n,f a t ə,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+folk_A,audio/main/folk_A_v4_a.mp3,s eː f oː x ə ɡ ɛ n,f oː x,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+folk_B,audio/main/folk_B_v4_a.mp3,s eː f oː k ə ɡ ɛ n,f oː k,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+folk_Q,audio/main/folk_Q_v4_a.mp3,s eː f oː k ə ɡ ɛ n,f oː k,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+geysir_A,audio/main/geysir_A_v4_a.mp3,s ɡ əɪ s ø r ʌ ɡ ɛ n,s ɡ əɪ s ø r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+geysir_B,audio/main/geysir_B_v4_a.mp3,s s eɪ s ə ə ɡ ɛ n,s s eɪ s ə,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+geysir_Q,audio/main/geysir_Q_v4_a.mp3,s eɪ k eɪ s ə ə ɡ ɛ n,k eɪ s ə,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+gud_A,audio/main/gud_A_v4_a.mp3,s eː ɡ ø θ ə ɡ ɛ n,ɡ ø θ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+gud_B,audio/main/gud_B_v4_a.mp3,s eː k uː ð ə ɡ ɛ n,k uː ð,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+gud_Q,audio/main/gud_Q_v4_a.mp3,s ɛ ɡ uː ð ə ɡ ɛ n,s ɛ ɡ uː ð,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+gull_A,audio/main/gull_A_v4_a.mp3,s eː ɡ ɔ ə ɡ ɛ n,ɡ ɔ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+gull_B,audio/main/gull_B_v4_a.mp3,s eː k ø r ç a ð ə ɡ ɛ n,k ø r ç a ð,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+gull_Q,audio/main/gull_Q_v4_a.mp3,s eː k ø t ə ə ɡ ɛ n,k ø t ə,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hekla_A,audio/main/hekla_A_v4_a.mp3,s eː h ɛ k l a ə ɡ ɛ n,h ɛ k l a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hekla_B,audio/main/hekla_B_v4_a.mp3,s eː h ɛ k l a ə ɡ ɛ n,h ɛ k l a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hekla_Q,audio/main/hekla_Q_v4_a.mp3,s eː h ɛ k l a ə ɡ ɛ n,h ɛ k l a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hestur_A,audio/main/hestur_A_v4_a.mp3,s eː h ʌ s t ə r ə ɡ ɛ n,h ʌ s t ə r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hestur_B,audio/main/hestur_B_v4_a.mp3,s ɛ h ɛ s t ɚ ə ɡ ɛ n,s ɛ h ɛ s t ɚ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hestur_Q,audio/main/hestur_Q_v4_a.mp3,s eɪ h ɛ s t ɚ ə ɡ ɛ n,h ɛ s t ɚ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hjalp_A,audio/main/hjalp_A_v4_a.mp3,s əɪ ç ɑː l p ə ɡ ɛ n,s əɪ ç ɑː l p,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hjalp_B,audio/main/hjalp_B_v4_a.mp3,s eɪ tʃ aʊ p ə ɡ ɛ n,tʃ aʊ p,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hjalp_Q,audio/main/hjalp_Q_v4_a.mp3,s eɪ tʃ aʊ p ɐ ɡ ɛ n,tʃ aʊ p,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hjarta_A,audio/main/hjarta_A_v4_a.mp3,s eː ç a r t a ə ɡ ɛ n,ç a r t a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hjarta_B,audio/main/hjarta_B_v4_a.mp3,s eː tʃ a r t a ə ɡ ɛ n,tʃ a r t a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hjarta_Q,audio/main/hjarta_Q_v4_a.mp3,s eː k a r t a ə ɡ ɛ n,k a r t a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hnifur_A,audio/main/hnifur_A_v4_a.mp3,s eː ç n iː v ø r ʌ ɡ ɛ n,ç n iː v ø r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hnifur_B,audio/main/hnifur_B_v4_a.mp3,s eɪ n iː v ɚ ɐ ɡ ɛ n,n iː v ɚ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hnifur_Q,audio/main/hnifur_Q_v4_a.mp3,s eɪ n iː v ɚ ɐ ɡ ɛ n,n iː v ɚ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hrafn_A,audio/main/hrafn_A_v4_a.mp3,s eː h r a f ə n ʌ ɡ ɛ n,h r a f ə n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hrafn_B,audio/main/hrafn_B_v4_a.mp3,s eː r a p ə n a ɡ ɛ n,r a p ə n a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hrafn_Q,audio/main/hrafn_Q_v4_a.mp3,s eː r a p ə n ə ɡ ɛ n,r a p ə n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hundur_A,audio/main/hundur_A_v4_a.mp3,s eː h ʌ n d ə r ə ɡ ɛ n,h ʌ n d ə r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hundur_B,audio/main/hundur_B_v4_a.mp3,s eː h ø n t ø r ə ɡ ɛ n,h ø n t ø r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hundur_Q,audio/main/hundur_Q_v4_a.mp3,s eɪ h y n t ø ð ə ɡ ɛ n,h y n t ø ð,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hvalur_A,audio/main/hvalur_A_v4_a.mp3,s eː x v ɑː l ø r ə ɡ ɛ n,x v ɑː l ø r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hvalur_B,audio/main/hvalur_B_v4_a.mp3,s eː k ɑː l uː r ə ɡ ɛ n,k ɑː l uː r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+hvalur_Q,audio/main/hvalur_Q_v4_a.mp3,s eɪ k ɑː l ø r ɐ ɡ ɛ n,k ɑː l ø r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+island_A,audio/main/island_A_v4_a.mp3,s eː iː s l a n d ə ɡ ɛ n,iː s l a n d,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+island_B,audio/main/island_B_v4_a.mp3,s eː iː s l a n t ə ɡ ɛ n,iː s l a n t,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+island_Q,audio/main/island_Q_v4_a.mp3,s eː iː s l a n t ə ɡ ɛ n,iː s l a n t,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+jokull_A,audio/main/jokull_A_v4_a.mp3,s eː j ø k ʊ ɬ ʌ ɡ ɛ n,j ø k ʊ ɬ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+jokull_B,audio/main/jokull_B_v4_a.mp3,s eː j ø k ə r ə ɡ ɛ n,j ø k ə r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+jokull_Q,audio/main/jokull_Q_v4_a.mp3,s eɪ j oː ɡ i t ə ɐ ɡ ɛ n,j oː ɡ i t ə,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+jord_A,audio/main/jord_A_v4_a.mp3,s eː j ʌ r θ ɐ ɡ ɛ n,j ʌ r θ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+jord_B,audio/main/jord_B_v4_a.mp3,s eː j oː θ ə ɡ ɛ n,j oː θ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+jord_Q,audio/main/jord_Q_v4_a.mp3,s eː j uː r θ ə ɡ ɛ n,j uː r θ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+langjokull_A,audio/main/langjokull_A_v4_a.mp3,s eː l ʌ ŋ j ø k ʌ ɬ ʌ ɡ ɛ n,l ʌ ŋ j ø k ʌ ɬ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+langjokull_B,audio/main/langjokull_B_v4_a.mp3,s eɪ l aʊ x ə k y t l ə ɡ ɛ n,l aʊ x ə k y t l,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+langjokull_Q,audio/main/langjokull_Q_v4_a.mp3,s eː l aʊ n x uː k ə ɬ ə ɡ ɛ n,l aʊ n x uː k ə ɬ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+laugavegur_A,audio/main/laugavegur_A_v4_a.mp3,s eː l aʊ ɡ ɑː v eː ɡ ʊ ʃ ə ɡ ɛ n,l aʊ ɡ ɑː v eː ɡ ʊ ʃ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+laugavegur_B,audio/main/laugavegur_B_v4_b.mp3,s eː l uː iː ɡ a v ɛ ɡ ʊ r ə ɡ ɛ n,l uː iː ɡ a v ɛ ɡ ʊ r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+laugavegur_Q,audio/main/laugavegur_Q_v4_a.mp3,s eː l uː ɡ a v ɛ ɡ ʊ r a ɡ ɛ n,l uː ɡ a v ɛ ɡ ʊ r a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+nott_A,audio/main/nott_A_v4_a.mp3,s əɪ n uː x t ə ɡ ɛ n,s əɪ n uː x t,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+nott_B,audio/main/nott_B_v4_a.mp3,s eɪ n oː t ə ɡ ɛ n,n oː t,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+nott_Q,audio/main/nott_Q_v4_a.mp3,s eɪ n oʊ t ɐ ɡ ɛ n,n oʊ t,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+olafur_A,audio/main/olafur_A_v4_a.mp3,s eː oː l ʌ f ø r ə ɡ ɛ n,oː l ʌ f ø r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+olafur_B,audio/main/olafur_B_v4_a.mp3,s eː oː l ʌ v iː r ʌ ɡ ɛ n,oː l ʌ v iː r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+olafur_Q,audio/main/olafur_Q_v4_a.mp3,s eː oː l ɔ v ø r ɐ ɡ ɛ n,oː l ɔ v ø r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+oli_A,audio/main/oli_A_v4_a.mp3,s eː oː l i ɐ ɡ ɛ n,oː l i,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+oli_B,audio/main/oli_B_v4_a.mp3,s eː oː l iː ə ɡ ɛ n,oː l iː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+oli_Q,audio/main/oli_Q_v4_a.mp3,s eɪ uː l i ɐ ɡ ɛ n,uː l i,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+reykjavik_A,audio/main/reykjavik_A_v4_a.mp3,s eː r eː ç ɡ j ɔ v ø k ə ɡ ɛ n,r eː ç ɡ j ɔ v ø k,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+reykjavik_B,audio/main/reykjavik_B_v4_a.mp3,s eː r iː a k ʌ v ɨ k ə ɡ ɛ n,r iː a k ʌ v ɨ k,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+reykjavik_Q,audio/main/reykjavik_Q_v4_a.mp3,s eː r r eː k ʌ v ɨ k ə ɡ ɛ n,r r eː k ʌ v ɨ k,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+saell_A,audio/main/saell_A_v4_a.mp3,s eː s aɪ ɬ ə ɡ ɛ n,s aɪ ɬ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+saell_B,audio/main/saell_B_v4_a.mp3,s eː s aɪ t ə ɡ ɛ n,s aɪ t,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+saell_Q,audio/main/saell_Q_v4_a.mp3,s eː s aɪ d ɬ ə ɡ ɛ n,s aɪ d ɬ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+saga_A,audio/main/saga_A_v4_a.mp3,s eː s ɑː ɡ a ə ɡ ɛ n,s ɑː ɡ a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+saga_B,audio/main/saga_B_v4_a.mp3,s eɪ s ɑː ɡ ʌ ə ɡ ɛ n,s ɑː ɡ ʌ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+saga_Q,audio/main/saga_Q_v4_a.mp3,s eː s a r a ə ɡ ɛ n,s a r a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+snjor_A,audio/main/snjor_A_v4_a.mp3,s eː s n j uː r ə ɡ ɛ n,s n j uː r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+snjor_B,audio/main/snjor_B_v4_a.mp3,s eː s n uː r ʌ ɡ ɛ n,s n uː r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+snjor_Q,audio/main/snjor_Q_v4_a.mp3,s eɪ s t n uː r ə ɡ ɛ n,s t n uː r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+steinn_A,audio/main/steinn_A_v4_a.mp3,s eɪ s t eɪ n ɐ ɡ ɛ n,s t eɪ n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+steinn_B,audio/main/steinn_B_v4_a.mp3,s eː ʃ d aɪ n θ ə ɡ ɛ n,ʃ d aɪ n θ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+steinn_Q,audio/main/steinn_Q_v4_a.mp3,s eː ʃ t aɪ d ə n ə ɡ ɛ n,ʃ t aɪ d ə n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+teppi_A,audio/main/teppi_A_v4_a.mp3,s eː d ɛ b ɨ ə ɡ ɛ n,d ɛ b ɨ,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+teppi_B,audio/main/teppi_B_v4_a.mp3,s eː t eː p iː ə ɡ ɛ n,t eː p iː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+teppi_Q,audio/main/teppi_Q_v4_a.mp3,s eː t ɛ p iː ə ɡ ɛ n,t ɛ p iː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+thingvellir_A,audio/main/thingvellir_A_v4_a.mp3,s eː θ ø ŋ v ɛ l ɨ r ʌ ɡ ɛ n,θ ø ŋ v ɛ l ɨ r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+thingvellir_B,audio/main/thingvellir_B_v4_a.mp3,s eː θ ɪ ŋ k v ɛ l ə ə ɡ ɛ n,θ ɪ ŋ k v ɛ l ə,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+thingvellir_Q,audio/main/thingvellir_Q_v4_a.mp3,s eɪ θ ɪ ŋ k v ɛ t l ɚ ɐ ɡ ɛ n n,θ ɪ ŋ k v ɛ t l ɚ ɐ ɡ ɛ n n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+thordur_A,audio/main/thordur_A_v4_a.mp3,s eː θ oː r ð ø r ʌ ɡ ɛ n,θ oː r ð ø r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+thordur_B,audio/main/thordur_B_v4_a.mp3,s eː θ ø ð ə ə ɡ ɛ n,θ ø ð ə,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+thordur_Q,audio/main/thordur_Q_v4_a.mp3,s eɪ θ uː ð oː ɐ ɡ ɛ n,θ uː ð oː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+vatn_A,audio/main/vatn_A_v4_a.mp3,s eː v a x t ə n ə ɡ ɛ n,v a x t ə n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+vatn_B,audio/main/vatn_B_v4_a.mp3,s eː v a h ə n ə ɡ ɛ n,v a h ə n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+vatn_Q,audio/main/vatn_Q_v4_a.mp3,s eː v a x n ə ɡ ɛ n,v a x n,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+velta_A,audio/main/velta_A_v4_a.mp3,s eː v ɛ l t a ə ɡ ɛ n,v ɛ l t a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+velta_B,audio/main/velta_B_v4_a.mp3,s eː v ɛ l d a ə ɡ ɛ n,v ɛ l d a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+velta_Q,audio/main/velta_Q_v4_a.mp3,s eː v ɛ l t a a ɡ ɛ n,v ɛ l t a a,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+vollur_A,audio/main/vollur_A_v4_a.mp3,s eɪ f ʌ ʃ l ə r ə ɡ ɛ n,f ʌ ʃ l ə r,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+vollur_B,audio/main/vollur_B_v4_a.mp3,s eɪ v ɚ t l uː ə ɡ ɛ n,v ɚ t l uː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398
+vollur_Q,audio/main/vollur_Q_v4_a.mp3,s eː v ʌ t l uː ə ɡ ɛ n,v ʌ t l uː,facebook/wav2vec2-xlsr-53-espeak-cv-ft,2c733782da5604684829819a5eb744c193fe9398

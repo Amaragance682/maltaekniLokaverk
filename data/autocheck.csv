@@ -1,0 +1,121 @@
+name,word_id,condition,check_feature,word_phones,auto
+auga_A,auga,A,vowel_au,ɔ ɡ a,n
+auga_B,auga,B,vowel_au,oː ɡ a,n
+auga_Q,auga,Q,vowel_au,oː j a,n
+banki_A,banki,A,diphthong_ng,b a ŋ k i,n
+banki_B,banki,B,diphthong_ng,b ɑː n a k i,n
+banki_Q,banki,Q,diphthong_ng,b aʊ n t iː,y
+bjorn_A,bjorn,A,stop_insertion,b j ɔ n,n
+bjorn_B,bjorn,B,stop_insertion,p j oː d ə n,n
+bjorn_Q,bjorn,Q,stop_insertion,p j uː t ə n,n
+draugur_A,draugur,A,vowel_au,d r aʊ ɡ ʊ r,n
+draugur_B,draugur,B,vowel_au,t r oː ɡ uː,n
+draugur_Q,draugur,Q,vowel_au,t r oː ɡ y,n
+draumur_A,draumur,A,vowel_au,d r aʊ m ø r,n
+draumur_B,draumur,B,vowel_au,t r oː m uː,n
+draumur_Q,draumur,Q,vowel_au,t r ɔ m y,n
+ekki_A,ekki,A,preaspiration,eː x ɡ iː,y
+ekki_B,ekki,B,preaspiration,ɛ x ɨ,n
+ekki_Q,ekki,Q,preaspiration,ɛ k iː,n
+epli_A,epli,A,preaspiration,ɛ p l iː,n
+epli_B,epli,B,preaspiration,ɛ p l i,n
+epli_Q,epli,Q,preaspiration,ɛ p l i,n
+eyjafjallajokull_A,eyjafjallajokull,A,stop_insertion,əɪ a f j a d l aɪ ø ɡ ʊ ɬ,y
+eyjafjallajokull_B,eyjafjallajokull,B,stop_insertion,a j a f j a t l a j ø k ə,y
+eyjafjallajokull_Q,eyjafjallajokull,Q,stop_insertion,eː j a f j a t l a j ø k ə l t,y
+fjall_A,fjall,A,stop_insertion,f iː a l,n
+fjall_B,fjall,B,stop_insertion,f iː a t ə,n
+fjall_Q,fjall,Q,stop_insertion,f a t ə,n
+folk_A,folk,A,sonorant_devoicing,f oː x,n
+folk_B,folk,B,sonorant_devoicing,f oː k,n
+folk_Q,folk,Q,sonorant_devoicing,f oː k,n
+geysir_A,geysir,A,palatal_stop,s ɡ əɪ s ø r,n
+geysir_B,geysir,B,palatal_stop,s s eɪ s ə,n
+geysir_Q,geysir,Q,palatal_stop,k eɪ s ə,n
+gud_A,gud,A,exception,ɡ ø θ,n
+gud_B,gud,B,exception,k uː ð,n
+gud_Q,gud,Q,exception,s ɛ ɡ uː ð,n
+gull_A,gull,A,vowel_u,ɡ ɔ,n
+gull_B,gull,B,vowel_u,k ø r ç a ð,y
+gull_Q,gull,Q,vowel_u,k ø t ə,y
+hekla_A,hekla,A,preaspiration,h ɛ k l a,n
+hekla_B,hekla,B,preaspiration,h ɛ k l a,n
+hekla_Q,hekla,Q,preaspiration,h ɛ k l a,n
+hestur_A,hestur,A,vowel_u,h ʌ s t ə r,n
+hestur_B,hestur,B,vowel_u,s ɛ h ɛ s t ɚ,n
+hestur_Q,hestur,Q,vowel_u,h ɛ s t ɚ,n
+hjalp_A,hjalp,A,sonorant_devoicing,s əɪ ç ɑː l p,n
+hjalp_B,hjalp,B,sonorant_devoicing,tʃ aʊ p,n
+hjalp_Q,hjalp,Q,sonorant_devoicing,tʃ aʊ p,n
+hjarta_A,hjarta,A,sonorant_devoicing,ç a r t a,
+hjarta_B,hjarta,B,sonorant_devoicing,tʃ a r t a,
+hjarta_Q,hjarta,Q,sonorant_devoicing,k a r t a,
+hnifur_A,hnifur,A,voiceless_initial,ç n iː v ø r,
+hnifur_B,hnifur,B,voiceless_initial,n iː v ɚ,
+hnifur_Q,hnifur,Q,voiceless_initial,n iː v ɚ,
+hrafn_A,hrafn,A,voiceless_initial,h r a f ə n,
+hrafn_B,hrafn,B,voiceless_initial,r a p ə n a,
+hrafn_Q,hrafn,Q,voiceless_initial,r a p ə n,
+hundur_A,hundur,A,vowel_u,h ʌ n d ə r,n
+hundur_B,hundur,B,vowel_u,h ø n t ø r,y
+hundur_Q,hundur,Q,vowel_u,h y n t ø ð,y
+hvalur_A,hvalur,A,hv,x v ɑː l ø r,n
+hvalur_B,hvalur,B,hv,k ɑː l uː r,n
+hvalur_Q,hvalur,Q,hv,k ɑː l ø r,n
+island_A,island,A,stop_insertion,iː s l a n d,n
+island_B,island,B,stop_insertion,iː s l a n t,n
+island_Q,island,Q,stop_insertion,iː s l a n t,n
+jokull_A,jokull,A,vowel_ö,j ø k ʊ ɬ,y
+jokull_B,jokull,B,vowel_ö,j ø k ə r,y
+jokull_Q,jokull,Q,vowel_ö,j oː ɡ i t ə,n
+jord_A,jord,A,vowel_ö,j ʌ r θ,n
+jord_B,jord,B,vowel_ö,j oː θ,n
+jord_Q,jord,Q,vowel_ö,j uː r θ,n
+langjokull_A,langjokull,A,diphthong_ng,l ʌ ŋ j ø k ʌ ɬ,n
+langjokull_B,langjokull,B,diphthong_ng,l aʊ x ə k y t l,y
+langjokull_Q,langjokull,Q,diphthong_ng,l aʊ n x uː k ə ɬ,y
+laugavegur_A,laugavegur,A,vowel_au,l aʊ ɡ ɑː v eː ɡ ʊ ʃ,n
+laugavegur_B,laugavegur,B,vowel_au,l uː iː ɡ a v ɛ ɡ ʊ r,n
+laugavegur_Q,laugavegur,Q,vowel_au,l uː ɡ a v ɛ ɡ ʊ r a,n
+nott_A,nott,A,preaspiration,s əɪ n uː x t,y
+nott_B,nott,B,preaspiration,n oː t,n
+nott_Q,nott,Q,preaspiration,n oʊ t,n
+olafur_A,olafur,A,fricative,oː l ʌ f ø r,n
+olafur_B,olafur,B,fricative,oː l ʌ v iː r,y
+olafur_Q,olafur,Q,fricative,oː l ɔ v ø r,y
+oli_A,oli,A,npc_name,oː l i,
+oli_B,oli,B,npc_name,oː l iː,
+oli_Q,oli,Q,npc_name,uː l i,
+reykjavik_A,reykjavik,A,palatal_stop,r eː ç ɡ j ɔ v ø k,y
+reykjavik_B,reykjavik,B,palatal_stop,r iː a k ʌ v ɨ k,n
+reykjavik_Q,reykjavik,Q,palatal_stop,r r eː k ʌ v ɨ k,n
+saell_A,saell,A,stop_insertion,s aɪ ɬ,n
+saell_B,saell,B,stop_insertion,s aɪ t,n
+saell_Q,saell,Q,stop_insertion,s aɪ d ɬ,y
+saga_A,saga,A,fricative,s ɑː ɡ a,n
+saga_B,saga,B,fricative,s ɑː ɡ ʌ,n
+saga_Q,saga,Q,fricative,s a r a,n
+snjor_A,snjor,A,stop_insertion,s n j uː r,n
+snjor_B,snjor,B,stop_insertion,s n uː r,n
+snjor_Q,snjor,Q,stop_insertion,s t n uː r,y
+steinn_A,steinn,A,stop_insertion,s t eɪ n,n
+steinn_B,steinn,B,stop_insertion,ʃ d aɪ n θ,n
+steinn_Q,steinn,Q,stop_insertion,ʃ t aɪ d ə n,n
+teppi_A,teppi,A,preaspiration,d ɛ b ɨ,n
+teppi_B,teppi,B,preaspiration,t eː p iː,n
+teppi_Q,teppi,Q,preaspiration,t ɛ p iː,n
+thingvellir_A,thingvellir,A,stop_insertion,θ ø ŋ v ɛ l ɨ r,n
+thingvellir_B,thingvellir,B,stop_insertion,θ ɪ ŋ k v ɛ l ə,n
+thingvellir_Q,thingvellir,Q,stop_insertion,θ ɪ ŋ k v ɛ t l ɚ ɐ ɡ ɛ n n,y
+thordur_A,thordur,A,fricative,θ oː r ð ø r,y
+thordur_B,thordur,B,fricative,θ ø ð ə,y
+thordur_Q,thordur,Q,fricative,θ uː ð oː,y
+vatn_A,vatn,A,preaspiration,v a x t ə n,y
+vatn_B,vatn,B,preaspiration,v a h ə n,n
+vatn_Q,vatn,Q,preaspiration,v a x n,n
+velta_A,velta,A,sonorant_devoicing,v ɛ l t a,n
+velta_B,velta,B,sonorant_devoicing,v ɛ l d a,n
+velta_Q,velta,Q,sonorant_devoicing,v ɛ l t a a,n
+vollur_A,vollur,A,vowel_ö,f ʌ ʃ l ə r,n
+vollur_B,vollur,B,vowel_ö,v ɚ t l uː,n
+vollur_Q,vollur,Q,vowel_ö,v ʌ t l uː,n
